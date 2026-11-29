@@ -26,8 +26,6 @@
 <a href="https://github.com/jiajia2222/Moumusic"><img src="https://github-readme-stats.zohan.tech/api/pin/?username=jiajia2222&repo=Moumusic&theme=github_dark&hide_border=true&bg_color=0d1117" alt="Moumusic" /></a>
 <a href="https://github.com/jiajia2222/graduation-wish-tree"><img src="https://github-readme-stats.zohan.tech/api/pin/?username=jiajia2222&repo=graduation-wish-tree&theme=github_dark&hide_border=true&bg_color=0d1117" alt="Graduation Wish Tree" /></a>
 
-<a href="https://github.com/jiajia2222/mailfree"><img src="https://github-readme-stats.zohan.tech/api/pin/?username=jiajia2222&repo=mailfree&theme=github_dark&hide_border=true&bg_color=0d1117" alt="Mailfree" /></a>
-<img src="https://github-readme-stats.zohan.tech/api/top-langs/?username=jiajia2222&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&langs_count=8" alt="Most used languages" />
 
 <br/>
 <br/>
